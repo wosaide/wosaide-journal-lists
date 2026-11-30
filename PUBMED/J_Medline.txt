@@ -305023,6 +305023,14 @@ ISSN (Online): 3120-4929
 IsoAbbr: Discov Pediatr
 NlmId: 9919281353206676
 --------------------------------------------------------
+JrId: 55262
+JournalTitle: Data analytics and topology
+MedAbbr: Data Anal Topol
+ISSN (Print): 3066-4322
+ISSN (Online): 3066-4314
+IsoAbbr: Data Anal Topol
+NlmId: 9919281253206676
+--------------------------------------------------------
 JrId: 55264
 JournalTitle: Applied earth science (2018)
 MedAbbr: Appl Earth Sci (2018)
