@@ -33451,7 +33451,7 @@ JrId: 4340
 JournalTitle: International journal for vitamin and nutrition research. Internationale Zeitschrift fur Vitamin- und Ernahrungsforschung. Journal international de vitaminologie et de nutrition
 MedAbbr: Int J Vitam Nutr Res
 ISSN (Print): 0300-9831
-ISSN (Online): 
+ISSN (Online): 1664-2821
 IsoAbbr: Int J Vitam Nutr Res
 NlmId: 1273304
 --------------------------------------------------------
@@ -305022,6 +305022,14 @@ ISSN (Print):
 ISSN (Online): 3120-4929
 IsoAbbr: Discov Pediatr
 NlmId: 9919281353206676
+--------------------------------------------------------
+JrId: 55260
+JournalTitle: Proceedings of the 2025 World Conference of the International Society for Virtual Rehabilitation. World Conference of the International Society for Virtual Rehabilitation (2025)
+MedAbbr: Proc 2025 World Conf Int Soc Virtual Rehabil (2025)
+ISSN (Print): 
+ISSN (Online): 
+IsoAbbr: Proc 2025 World Conf Int Soc Virtual Rehabil (2025)
+NlmId: 9919281253106676
 --------------------------------------------------------
 JrId: 55262
 JournalTitle: Data analytics and topology
