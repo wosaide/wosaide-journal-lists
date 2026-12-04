@@ -305046,3 +305046,11 @@ ISSN (Print): 2572-6838
 ISSN (Online): 2572-6846
 IsoAbbr: Appl Earth Sci (2018)
 NlmId: 9919281253306676
+--------------------------------------------------------
+JrId: 55266
+JournalTitle: Journal of clinical medicine (Chesterton, Ind.)
+MedAbbr: J Clin Med (Chestert)
+ISSN (Print): 
+ISSN (Online): 2995-6315
+IsoAbbr: J Clin Med (Chestert)
+NlmId: 9919281253006676
