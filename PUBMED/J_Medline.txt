@@ -305039,6 +305039,14 @@ ISSN (Online): 3066-4314
 IsoAbbr: Data Anal Topol
 NlmId: 9919281253206676
 --------------------------------------------------------
+JrId: 55263
+JournalTitle: Journal of nonprofit education and leadership
+MedAbbr: J Nonprofit Educ Leadersh
+ISSN (Print): 2374-7838
+ISSN (Online): 2157-0604
+IsoAbbr: J Nonprofit Educ Leadersh
+NlmId: 9919281353106676
+--------------------------------------------------------
 JrId: 55264
 JournalTitle: Applied earth science (2018)
 MedAbbr: Appl Earth Sci (2018)
@@ -305054,3 +305062,27 @@ ISSN (Print):
 ISSN (Online): 2995-6315
 IsoAbbr: J Clin Med (Chestert)
 NlmId: 9919281253006676
+--------------------------------------------------------
+JrId: 55269
+JournalTitle: Journal of woman's reproductive health
+MedAbbr: J Womans Reprod Health
+ISSN (Print): 
+ISSN (Online): 2381-862X
+IsoAbbr: J Womans Reprod Health
+NlmId: 9919282353406676
+--------------------------------------------------------
+JrId: 55277
+JournalTitle: Nature progress. Oncology
+MedAbbr: Nat Prog Oncol
+ISSN (Print): 
+ISSN (Online): 3120-421X
+IsoAbbr: Nat Prog Oncol
+NlmId: 9919282139506676
+--------------------------------------------------------
+JrId: 55278
+JournalTitle: Nature progress. Brain health
+MedAbbr: Nat Prog Brain Health
+ISSN (Print): 
+ISSN (Online): 3120-4201
+IsoAbbr: Nat Prog Brain Health
+NlmId: 9919282139406676
