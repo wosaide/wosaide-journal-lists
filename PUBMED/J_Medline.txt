@@ -305086,3 +305086,11 @@ ISSN (Print):
 ISSN (Online): 3120-4201
 IsoAbbr: Nat Prog Brain Health
 NlmId: 9919282139406676
+--------------------------------------------------------
+JrId: 55281
+JournalTitle: Journal of information display
+MedAbbr: J Inf Disp
+ISSN (Print): 1598-0316
+ISSN (Online): 2158-1606
+IsoAbbr: J Inf Disp
+NlmId: 9919282248406676
