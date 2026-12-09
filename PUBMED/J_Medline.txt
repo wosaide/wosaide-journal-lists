@@ -304935,6 +304935,14 @@ ISSN (Online): 2304-4977
 IsoAbbr: Sovrem Zarubezhnaia Psikhologiia
 NlmId: 9919276878206676
 --------------------------------------------------------
+JrId: 55243
+JournalTitle: Dynamics of asymmetric conflict
+MedAbbr: Dyn Asymmetric Confl
+ISSN (Print): 1746-7586
+ISSN (Online): 1746-7594
+IsoAbbr: Dyn Asymmetric Confl
+NlmId: 9919276568206676
+--------------------------------------------------------
 JrId: 55245
 JournalTitle: Npj soil ecology
 MedAbbr: Npj Soil Ecol
@@ -305006,6 +305014,14 @@ ISSN (Print):
 ISSN (Online): 
 IsoAbbr: ARC Environ Health Adv
 NlmId: 9919281052306676
+--------------------------------------------------------
+JrId: 55256
+JournalTitle: Colloids and interfaces
+MedAbbr: Colloids Interfaces
+ISSN (Print): 
+ISSN (Online): 2504-5377
+IsoAbbr: Colloids Interfaces
+NlmId: 9919281353306676
 --------------------------------------------------------
 JrId: 55258
 JournalTitle: Npj palaeoecosystems
