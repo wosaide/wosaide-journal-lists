@@ -290847,6 +290847,14 @@ ISSN (Online): 2836-9386
 IsoAbbr: NEJM AI
 NlmId: 9918752186406676
 --------------------------------------------------------
+JrId: 53145
+JournalTitle: Comparative immunology reports
+MedAbbr: Comp Immunol Rep
+ISSN (Print): 
+ISSN (Online): 2950-3116
+IsoAbbr: Comp Immunol Rep
+NlmId: 9918752081006676
+--------------------------------------------------------
 JrId: 53146
 JournalTitle: Chemistry education research and practice : CERP
 MedAbbr: Chem Educ Res Pract
