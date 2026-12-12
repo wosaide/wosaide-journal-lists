@@ -304815,6 +304815,14 @@ ISSN (Online): 3050-8460
 IsoAbbr: J Dermatol Res
 NlmId: 9919275853306676
 --------------------------------------------------------
+JrId: 55223
+JournalTitle: Horizons in neuroscience research
+MedAbbr: Horiz Neurosci Res
+ISSN (Print): 2159-113X
+ISSN (Online): 
+IsoAbbr: Horiz Neurosci Res
+NlmId: 101532314
+--------------------------------------------------------
 JrId: 55225
 JournalTitle: ...International Conference on Indoor Air Quality, Ventilation & Energy Conservation in Buildings. International Conference on Indoor Air Quality, Ventilation & Energy Conservation in Buildings
 MedAbbr: Int Conf Indoor Air Qual Vent Energy Conserv Build
@@ -304950,6 +304958,14 @@ ISSN (Print): 1746-7586
 ISSN (Online): 1746-7594
 IsoAbbr: Dyn Asymmetric Confl
 NlmId: 9919276568206676
+--------------------------------------------------------
+JrId: 55244
+JournalTitle: PLOS aging and health
+MedAbbr: PLOS Aging Health
+ISSN (Print): 
+ISSN (Online): 3070-801X
+IsoAbbr: PLOS Aging Health
+NlmId: 9919276568606676
 --------------------------------------------------------
 JrId: 55245
 JournalTitle: Npj soil ecology
@@ -305094,6 +305110,14 @@ ISSN (Print):
 ISSN (Online): 2381-862X
 IsoAbbr: J Womans Reprod Health
 NlmId: 9919282353406676
+--------------------------------------------------------
+JrId: 55270
+JournalTitle: Digital journal of case reports in ophthalmology
+MedAbbr: Digit J Case Rep Ophthalmol
+ISSN (Print): 
+ISSN (Online): 3144-282X
+IsoAbbr: Digit J Case Rep Ophthalmol
+NlmId: 9919282253306676
 --------------------------------------------------------
 JrId: 55277
 JournalTitle: Nature progress. Oncology
