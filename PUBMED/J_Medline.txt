@@ -304911,6 +304911,14 @@ ISSN (Online): 2977-8565
 IsoAbbr: Eur Heart J Valvular Struct Heart Dis
 NlmId: 9919276952706676
 --------------------------------------------------------
+JrId: 55236
+JournalTitle: Journal of the first-year experience & students in transition
+MedAbbr: J First Year Exp Stud Transit
+ISSN (Print): 1542-3077
+ISSN (Online): 2373-0153
+IsoAbbr: J First Year Exp Stud Transit
+NlmId: 9919276952806676
+--------------------------------------------------------
 JrId: 55237
 JournalTitle: The EANM journal
 MedAbbr: EANM J
@@ -305094,6 +305102,14 @@ ISSN (Print): 2572-6838
 ISSN (Online): 2572-6846
 IsoAbbr: Appl Earth Sci (2018)
 NlmId: 9919281253306676
+--------------------------------------------------------
+JrId: 55265
+JournalTitle: SIAM journal on life sciences
+MedAbbr: SIAM J Life Sci
+ISSN (Print): 
+ISSN (Online): 3066-7410
+IsoAbbr: SIAM J Life Sci
+NlmId: 9919281252906676
 --------------------------------------------------------
 JrId: 55266
 JournalTitle: Journal of clinical medicine (Chesterton, Ind.)
