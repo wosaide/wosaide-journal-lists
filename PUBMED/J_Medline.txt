@@ -305135,6 +305135,14 @@ ISSN (Online): 3144-282X
 IsoAbbr: Digit J Case Rep Ophthalmol
 NlmId: 9919282253306676
 --------------------------------------------------------
+JrId: 55271
+JournalTitle: Digital medical engineering
+MedAbbr: Digit Med Eng
+ISSN (Print): 
+ISSN (Online): 3070-5428
+IsoAbbr: Digit Med Eng
+NlmId: 9919282353306676
+--------------------------------------------------------
 JrId: 55277
 JournalTitle: Nature progress. Oncology
 MedAbbr: Nat Prog Oncol
