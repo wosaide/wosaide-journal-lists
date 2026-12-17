@@ -305119,6 +305119,14 @@ ISSN (Online): 2995-6315
 IsoAbbr: J Clin Med (Chestert)
 NlmId: 9919281253006676
 --------------------------------------------------------
+JrId: 55268
+JournalTitle: Proceedings of the ... IASEAI Conference. International Association for Safe & Ethical AI Conference
+MedAbbr: Proc IASEAI Conf
+ISSN (Print): 
+ISSN (Online): 3144-0525
+IsoAbbr: Proc IASEAI Conf
+NlmId: 9919282253406676
+--------------------------------------------------------
 JrId: 55269
 JournalTitle: Journal of woman's reproductive health
 MedAbbr: J Womans Reprod Health
