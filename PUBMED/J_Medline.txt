@@ -165490,7 +165490,7 @@ NlmId: 101464667
 JrId: 34294
 JournalTitle: The open epidemiology journal
 MedAbbr: Open Epidemiol J
-ISSN (Print): 1874-2971
+ISSN (Print): 
 ISSN (Online): 1874-2971
 IsoAbbr: Open Epidemiol J
 NlmId: 101469692
@@ -180290,7 +180290,7 @@ NlmId: 101519891
 JrId: 36846
 JournalTitle: Diversity
 MedAbbr: Diversity (Basel)
-ISSN (Print): 1424-2818
+ISSN (Print): 
 ISSN (Online): 1424-2818
 IsoAbbr: Diversity (Basel)
 NlmId: 101520026
@@ -197083,7 +197083,7 @@ JrId: 39245
 JournalTitle: Intervencion psicosocial
 MedAbbr: Interv Psicosoc
 ISSN (Print): 1132-0559
-ISSN (Online): 2173-4712
+ISSN (Online): 
 IsoAbbr: Interv Psicosoc
 NlmId: 101560257
 --------------------------------------------------------
@@ -212426,7 +212426,7 @@ NlmId: 101610216
 JrId: 41514
 JournalTitle: Research and reports in medicinal chemistry
 MedAbbr: Res Rep Med Chem
-ISSN (Print): 2230-5238
+ISSN (Print): 
 ISSN (Online): 2230-5238
 IsoAbbr: Res Rep Med Chem
 NlmId: 101610218
@@ -238763,7 +238763,7 @@ JrId: 45334
 JournalTitle: MedEdPublish
 MedAbbr: MedEdPublish
 ISSN (Print): 
-ISSN (Online): 2312-7996
+ISSN (Online): 
 IsoAbbr: MedEdPublish
 NlmId: 101683837
 --------------------------------------------------------
@@ -263762,7 +263762,7 @@ NlmId: 101758520
 JrId: 49060
 JournalTitle: Current research in biotechnology
 MedAbbr: Curr Res Biotechnol
-ISSN (Print): 2590-2628
+ISSN (Print): 
 ISSN (Online): 2590-2628
 IsoAbbr: Curr Res Biotechnol
 NlmId: 101758641
@@ -267371,7 +267371,7 @@ JrId: 49601
 JournalTitle: Soa--ch'ongsonyon chongsin uihak = Journal of child & adolescent psychiatry
 MedAbbr: Soa Chongsonyon Chongsin Uihak
 ISSN (Print): 1225-729X
-ISSN (Online): 2233-9183
+ISSN (Online): 
 IsoAbbr: Soa Chongsonyon Chongsin Uihak
 NlmId: 9440189
 --------------------------------------------------------
@@ -271995,7 +271995,7 @@ JrId: 50282
 JournalTitle: Current topics in phytochemistry
 MedAbbr: Curr Top Phytochem
 ISSN (Print): 0972-4796
-ISSN (Online): 0972-4796
+ISSN (Online): 
 IsoAbbr: Curr Top Phytochem
 NlmId: 101774798
 --------------------------------------------------------
@@ -274282,7 +274282,7 @@ NlmId: 9516985
 JrId: 50623
 JournalTitle: US cardiology
 MedAbbr: US Cardiol
-ISSN (Print): 1758-3896
+ISSN (Print): 
 ISSN (Online): 1758-3896
 IsoAbbr: US Cardiol
 NlmId: 101574791
@@ -275034,7 +275034,7 @@ NlmId: 9918227270506676
 JrId: 50743
 JournalTitle: Frontiers in pain research (Lausanne, Switzerland)
 MedAbbr: Front Pain Res (Lausanne)
-ISSN (Print): 2673-561X
+ISSN (Print): 
 ISSN (Online): 2673-561X
 IsoAbbr: Front Pain Res (Lausanne)
 NlmId: 9918227269806676
@@ -275050,7 +275050,7 @@ NlmId: 9918227275506676
 JrId: 50745
 JournalTitle: Frontiers in rehabilitation sciences
 MedAbbr: Front Rehabil Sci
-ISSN (Print): 2673-6861
+ISSN (Print): 
 ISSN (Online): 2673-6861
 IsoAbbr: Front Rehabil Sci
 NlmId: 9918227358906676
@@ -275618,7 +275618,7 @@ NlmId: 9918231203906676
 JrId: 50828
 JournalTitle: Frontiers in aging
 MedAbbr: Front Aging
-ISSN (Print): 2673-6217
+ISSN (Print): 
 ISSN (Online): 2673-6217
 IsoAbbr: Front Aging
 NlmId: 9918231199706676
@@ -276483,7 +276483,7 @@ JrId: 50960
 JournalTitle: Proceedings. International Database Engineering and Applications Symposium
 MedAbbr: Proc Int Database Eng Appl Symp
 ISSN (Print): 
-ISSN (Online): 1098-8068
+ISSN (Online): 
 IsoAbbr: Proc Int Database Eng Appl Symp
 NlmId: 9918266300106676
 --------------------------------------------------------
@@ -279674,7 +279674,7 @@ NlmId: 9918351278506676
 JrId: 51426
 JournalTitle: International journal of behavioral research & psychology
 MedAbbr: Int J Behav Res Psychol
-ISSN (Print): 2332-3000
+ISSN (Print): 
 ISSN (Online): 2332-3000
 IsoAbbr: Int J Behav Res Psychol
 NlmId: 9918351182506676
@@ -279882,7 +279882,7 @@ NlmId: 9918366888506676
 JrId: 51460
 JournalTitle: Kidney and dialysis
 MedAbbr: Kidney Dial
-ISSN (Print): 2673-8236
+ISSN (Print): 
 ISSN (Online): 2673-8236
 IsoAbbr: Kidney Dial
 NlmId: 9918366984506676
@@ -284186,7 +284186,7 @@ NlmId: 9918487341506676
 JrId: 52104
 JournalTitle: Frontiers in insect science
 MedAbbr: Front Insect Sci
-ISSN (Print): 2673-8600
+ISSN (Print): 
 ISSN (Online): 2673-8600
 IsoAbbr: Front Insect Sci
 NlmId: 9918487348806676
@@ -287298,7 +287298,7 @@ NlmId: 9425423
 JrId: 52606
 JournalTitle: Archivos peruanos de cardiologia y cirugia cardiovascular
 MedAbbr: Arch Peru Cardiol Cir Cardiovasc
-ISSN (Print): 2708-7212
+ISSN (Print): 
 ISSN (Online): 2708-7212
 IsoAbbr: Arch Peru Cardiol Cir Cardiovasc
 NlmId: 9918300982406676
@@ -288074,7 +288074,7 @@ NlmId: 9918646286706676
 JrId: 52725
 JournalTitle: Device
 MedAbbr: Device
-ISSN (Print): 2666-9994
+ISSN (Print): 
 ISSN (Online): 2666-9986
 IsoAbbr: Device
 NlmId: 9918646081706676
@@ -289234,8 +289234,8 @@ NlmId: 9918697586906676
 JrId: 52894
 JournalTitle: Coastal engineering : proceedings of the ... international conference. International Conference on Coastal Engineering
 MedAbbr: Coast Eng Int Conf Coast Eng
-ISSN (Print): 0893-8717
-ISSN (Online): 2156-1028
+ISSN (Print): 
+ISSN (Online): 
 IsoAbbr: Coast Eng Int Conf Coast Eng
 NlmId: 9918697587006676
 --------------------------------------------------------
@@ -296658,7 +296658,7 @@ NlmId: 9918988796106676
 JrId: 53991
 JournalTitle: Revista Mocambicana de ciencias de saude
 MedAbbr: Rev Mocamb Cienc Saude
-ISSN (Print): 2311-3308
+ISSN (Print): 
 ISSN (Online): 
 IsoAbbr: Rev Mocamb Cienc Saude
 NlmId: 9918988895806676
@@ -298266,7 +298266,7 @@ NlmId: 9919033004106676
 JrId: 54225
 JournalTitle: ... International Conference on Affective Computing and Intelligent Interaction Workshops and Demos. ACII (Conference)
 MedAbbr: Int Conf Affect Comput Intell Interact Workshops Demos
-ISSN (Print): 3068-4382
+ISSN (Print): 
 ISSN (Online): 3068-4390
 IsoAbbr: Int Conf Affect Comput Intell Interact Workshops Demos
 NlmId: 9919032902706676
