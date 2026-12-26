@@ -169194,7 +169194,7 @@ NlmId: 101471225
 JrId: 34808
 JournalTitle: The open immunology journal
 MedAbbr: Open Immunol J
-ISSN (Print): 1874-2262
+ISSN (Print): 
 ISSN (Online): 1874-2262
 IsoAbbr: Open Immunol J
 NlmId: 101480037
@@ -171266,7 +171266,7 @@ NlmId: 101488689
 JrId: 35591
 JournalTitle: Journal of epithelial biology & pharmacology
 MedAbbr: J Epithel Biol Pharmacol
-ISSN (Print): 1875-0443
+ISSN (Print): 
 ISSN (Online): 1875-0443
 IsoAbbr: J Epithel Biol Pharmacol
 NlmId: 101491072
@@ -172282,7 +172282,7 @@ NlmId: 101499207
 JrId: 35756
 JournalTitle: Herpetology notes
 MedAbbr: Herpetol Notes
-ISSN (Print): 2071-5773
+ISSN (Print): 
 ISSN (Online): 2071-5773
 IsoAbbr: Herpetol Notes
 NlmId: 101499346
@@ -190658,7 +190658,7 @@ NlmId: 101537771
 JrId: 38317
 JournalTitle: Proceedings of the Institute of Acoustics. Institute of Acoustics (Great Britain)
 MedAbbr: Proc Inst Acoust
-ISSN (Print): 1478-6095
+ISSN (Print): 
 ISSN (Online): 1478-6095
 IsoAbbr: Proc Inst Acoust
 NlmId: 101537785
@@ -191931,7 +191931,7 @@ JrId: 38491
 JournalTitle: Zeitschrift fur Gesundheitswissenschaften = Journal of public health
 MedAbbr: Z Gesundh Wiss
 ISSN (Print): 0943-1853
-ISSN (Online): 1613-2238
+ISSN (Online): 
 IsoAbbr: Z Gesundh Wiss
 NlmId: 9425271
 --------------------------------------------------------
@@ -194874,7 +194874,7 @@ NlmId: 101220059
 JrId: 38911
 JournalTitle: Vadose zone journal : VZJ
 MedAbbr: Vadose Zone J
-ISSN (Print): 1539-1663
+ISSN (Print): 
 ISSN (Online): 1539-1663
 IsoAbbr: Vadose Zone J
 NlmId: 101235416
@@ -209594,7 +209594,7 @@ NlmId: 101603778
 JrId: 41105
 JournalTitle: Journal of social, behavioral and health sciences
 MedAbbr: J Soc Behav Health Sci
-ISSN (Print): 1948-3260
+ISSN (Print): 
 ISSN (Online): 1948-3260
 IsoAbbr: J Soc Behav Health Sci
 NlmId: 101603780
@@ -218754,7 +218754,7 @@ NlmId: 101151733
 JrId: 42461
 JournalTitle: ISRN Molecular Imaging
 MedAbbr: ISRN Mol Imaging
-ISSN (Print): 2090-8962
+ISSN (Print): 
 ISSN (Online): 2090-8962
 IsoAbbr: ISRN Mol Imaging
 NlmId: 101630246
@@ -226306,7 +226306,7 @@ NlmId: 101580190
 JrId: 43546
 JournalTitle: Current treatment options in pediatrics
 MedAbbr: Curr Treat Options Pediatr
-ISSN (Print): 2198-6088
+ISSN (Print): 
 ISSN (Online): 2198-6088
 IsoAbbr: Curr Treat Options Pediatr
 NlmId: 101651105
@@ -246754,7 +246754,7 @@ NlmId: 101705788
 JrId: 46520
 JournalTitle: Proceedings. IEEE International Conference on Micro Electro Mechanical Systems
 MedAbbr: Proc IEEE Int Conf Micro Electro Mech Syst
-ISSN (Print): 1084-6999
+ISSN (Print): 
 ISSN (Online): 
 IsoAbbr: Proc IEEE Int Conf Micro Electro Mech Syst
 NlmId: 101705630
@@ -246826,7 +246826,7 @@ NlmId: 101690691
 JrId: 46534
 JournalTitle: Liver research (Beijing, China)
 MedAbbr: Liver Res
-ISSN (Print): 2096-2878
+ISSN (Print): 
 ISSN (Online): 2542-5684
 IsoAbbr: Liver Res
 NlmId: 101705555
@@ -252114,7 +252114,7 @@ NlmId: 101123364
 JrId: 47331
 JournalTitle: Yan ke xue bao (2016)
 MedAbbr: Yan Ke Xue Bao (Hong Kong)
-ISSN (Print): 1000-4432
+ISSN (Print): 
 ISSN (Online): 
 IsoAbbr: Yan Ke Xue Bao (Hong Kong)
 NlmId: 101691607
@@ -256418,7 +256418,7 @@ NlmId: 101733301
 JrId: 47961
 JournalTitle: SOJ psychology
 MedAbbr: SOJ Psychol
-ISSN (Print): 2374-6874
+ISSN (Print): 
 ISSN (Online): 2374-6874
 IsoAbbr: SOJ Psychol
 NlmId: 101733232
@@ -258882,7 +258882,7 @@ NlmId: 101738005
 JrId: 48337
 JournalTitle: Nature machine intelligence
 MedAbbr: Nat Mach Intell
-ISSN (Print): 2522-5839
+ISSN (Print): 
 ISSN (Online): 2522-5839
 IsoAbbr: Nat Mach Intell
 NlmId: 101740243
@@ -273267,7 +273267,7 @@ JrId: 50471
 JournalTitle: Entomologica Austriaca : zeitschrift der Osterreichischen entomologischen gesellschaft
 MedAbbr: Entomol Austriaca
 ISSN (Print): 
-ISSN (Online): 1681-0406
+ISSN (Online): 
 IsoAbbr: Entomol Austriaca
 NlmId: 101777116
 --------------------------------------------------------
@@ -273786,7 +273786,7 @@ NlmId: 101777955
 JrId: 50544
 JournalTitle: Revista de bioetica y derecho & perspectivas bioeticas
 MedAbbr: Rev Bioet Derecho Perspect Bioet
-ISSN (Print): 2545-6385
+ISSN (Print): 
 ISSN (Online): 2545-6385
 IsoAbbr: Rev Bioet Derecho Perspect Bioet
 NlmId: 101762888
@@ -274642,7 +274642,7 @@ NlmId: 9918205372506676
 JrId: 50682
 JournalTitle: ISME communications
 MedAbbr: ISME Commun
-ISSN (Print): 2730-6151
+ISSN (Print): 
 ISSN (Online): 2730-6151
 IsoAbbr: ISME Commun
 NlmId: 9918205372406676
@@ -274682,7 +274682,7 @@ NlmId: 9918226380906676
 JrId: 50691
 JournalTitle: Emerging trends in drugs, addictions, and health
 MedAbbr: Emerg Trends Drugs Addict Health
-ISSN (Print): 2667-1182
+ISSN (Print): 
 ISSN (Online): 2667-1182
 IsoAbbr: Emerg Trends Drugs Addict Health
 NlmId: 9918226480006676
@@ -275226,7 +275226,7 @@ NlmId: 9918227353706676
 JrId: 50770
 JournalTitle: Frontiers in allergy
 MedAbbr: Front Allergy
-ISSN (Print): 2673-6101
+ISSN (Print): 
 ISSN (Online): 2673-6101
 IsoAbbr: Front Allergy
 NlmId: 9918227355906676
@@ -276722,8 +276722,8 @@ NlmId: 9918281681406676
 JrId: 50994
 JournalTitle: Medicina sportiva (Krakow, Poland : English ed.)
 MedAbbr: Med Sportiva (Krakow Engl Ed)
-ISSN (Print): 1429-0022
-ISSN (Online): 1734-2260
+ISSN (Print): 
+ISSN (Online): 
 IsoAbbr: Med Sportiva (Krakow Engl Ed)
 NlmId: 101191281
 --------------------------------------------------------
@@ -277514,7 +277514,7 @@ NlmId: 9918284265606676
 JrId: 51103
 JournalTitle: PhotoniX
 MedAbbr: Photonix
-ISSN (Print): 2662-1991
+ISSN (Print): 
 ISSN (Online): 2662-1991
 IsoAbbr: Photonix
 NlmId: 9918284265506676
@@ -277802,7 +277802,7 @@ NlmId: 9918300984306676
 JrId: 51142
 JournalTitle: Physiologia
 MedAbbr: Physiologia
-ISSN (Print): 2673-9488
+ISSN (Print): 
 ISSN (Online): 2673-9488
 IsoAbbr: Physiologia
 NlmId: 9918300879006676
@@ -277882,7 +277882,7 @@ NlmId: 9918300878706676
 JrId: 51152
 JournalTitle: Animal biotelemetry
 MedAbbr: Anim Biotelemetry
-ISSN (Print): 2050-3385
+ISSN (Print): 
 ISSN (Online): 2050-3385
 IsoAbbr: Anim Biotelemetry
 NlmId: 101648674
@@ -278426,7 +278426,7 @@ NlmId: 9918317788306676
 JrId: 51239
 JournalTitle: Health sciences review (Oxford, England)
 MedAbbr: Health Sci Rev (Oxf)
-ISSN (Print): 2772-6320
+ISSN (Print): 
 ISSN (Online): 2772-6320
 IsoAbbr: Health Sci Rev (Oxf)
 NlmId: 9918317788706676
@@ -279659,7 +279659,7 @@ JrId: 51424
 JournalTitle: Gerontology and geriatric research
 MedAbbr: Gerontol Geriatr Res
 ISSN (Print): 
-ISSN (Online): 2733-2292
+ISSN (Online): 
 IsoAbbr: Gerontol Geriatr Res
 NlmId: 9918351188206676
 --------------------------------------------------------
@@ -279923,7 +279923,7 @@ JrId: 51469
 JournalTitle: Diversity in higher education
 MedAbbr: Divers High Educ
 ISSN (Print): 
-ISSN (Online): 1479-3644
+ISSN (Online): 
 IsoAbbr: Divers High Educ
 NlmId: 9918367185806676
 --------------------------------------------------------
@@ -280570,7 +280570,7 @@ NlmId: 9918383983506676
 JrId: 51562
 JournalTitle: Biodiversity Information Science and Standards
 MedAbbr: Biodivers Inf Sci Stand
-ISSN (Print): 2535-0897
+ISSN (Print): 
 ISSN (Online): 2535-0897
 IsoAbbr: Biodivers Inf Sci Stand
 NlmId: 9918383983606676
@@ -280778,7 +280778,7 @@ NlmId: 9918383859506676
 JrId: 51592
 JournalTitle: Journal of quantitative description: digital media
 MedAbbr: J Quant Descr Digit Media
-ISSN (Print): 2673-8813
+ISSN (Print): 
 ISSN (Online): 2673-8813
 IsoAbbr: J Quant Descr Digit Media
 NlmId: 9918383865506676
@@ -282338,7 +282338,7 @@ NlmId: 9918434584106676
 JrId: 51820
 JournalTitle: POCUS journal
 MedAbbr: POCUS J
-ISSN (Print): 2369-8543
+ISSN (Print): 
 ISSN (Online): 2369-8543
 IsoAbbr: POCUS J
 NlmId: 9918434088906676
@@ -282954,7 +282954,7 @@ NlmId: 9918452381806676
 JrId: 51910
 JournalTitle: Natural sciences (Weinheim, Germany)
 MedAbbr: Nat Sci (Weinh)
-ISSN (Print): 2698-6248
+ISSN (Print): 
 ISSN (Online): 2698-6248
 IsoAbbr: Nat Sci (Weinh)
 NlmId: 9918452487906676
@@ -283986,7 +283986,7 @@ NlmId: 9918487376006676
 JrId: 52069
 JournalTitle: Extracellular vesicle
 MedAbbr: Extracell Vesicle
-ISSN (Print): 2773-0417
+ISSN (Print): 
 ISSN (Online): 2773-0417
 IsoAbbr: Extracell Vesicle
 NlmId: 9918487587406676
@@ -292546,7 +292546,7 @@ NlmId: 9918820788306676
 JrId: 53398
 JournalTitle: Contributions to tobacco and nicotine research
 MedAbbr: Contrib Tob Nicotine Res
-ISSN (Print): 2719-9509
+ISSN (Print): 
 ISSN (Online): 2719-9509
 IsoAbbr: Contrib Tob Nicotine Res
 NlmId: 9918249511606676
@@ -297248,7 +297248,7 @@ IsoAbbr: Int J High Speed Electron Syst
 NlmId: 9918993793206676
 --------------------------------------------------------
 JrId: 54077
-JournalTitle: NPJ dementia
+JournalTitle: Npj dementia
 MedAbbr: NPJ Dement
 ISSN (Print): 
 ISSN (Online): 3005-1940
@@ -299298,7 +299298,7 @@ NlmId: 9919061473306676
 JrId: 54370
 JournalTitle: Journal of dementia and alzheimer's disease
 MedAbbr: J Dement Alzheimers Dis
-ISSN (Print): 3042-4518
+ISSN (Print): 
 ISSN (Online): 3042-4518
 IsoAbbr: J Dement Alzheimers Dis
 NlmId: 9919061473506676
@@ -299434,8 +299434,8 @@ NlmId: 101571699
 JrId: 54389
 JournalTitle: ... European symposium on artificial neural networks, computational intelligence and machine learning
 MedAbbr: Eur Symp Artif Neural Netw Comput Intell Mach Learn
-ISSN (Print): 3041-4865
-ISSN (Online): 3041-4873
+ISSN (Print): 
+ISSN (Online): 
 IsoAbbr: Eur Symp Artif Neural Netw Comput Intell Mach Learn
 NlmId: 9919068173806676
 --------------------------------------------------------
@@ -300115,7 +300115,7 @@ JrId: 54494
 JournalTitle: Taiwan yun dong jiao yu xue bao = Journal of Taiwan sport pedagogy
 MedAbbr: Taiwan Yun Dong Jiao Yu Xue Bao
 ISSN (Print): 1991-1513
-ISSN (Online): 1991-1513
+ISSN (Online): 
 IsoAbbr: Taiwan Yun Dong Jiao Yu Xue Bao
 NlmId: 9919208466706676
 --------------------------------------------------------
@@ -301912,7 +301912,7 @@ IsoAbbr: Asian J Biol Sci
 NlmId: 9919254716106676
 --------------------------------------------------------
 JrId: 54768
-JournalTitle: Trends open
+JournalTitle: Trends Open
 MedAbbr: Trends Open
 ISSN (Print): 
 ISSN (Online): 3117-3470
@@ -303394,7 +303394,7 @@ NlmId: 9919261214406676
 JrId: 54987
 JournalTitle: International journal of school health
 MedAbbr: Int J Sch Health
-ISSN (Print): 2345-5152
+ISSN (Print): 
 ISSN (Online): 2383-1219
 IsoAbbr: Int J Sch Health
 NlmId: 101702483
@@ -304210,7 +304210,7 @@ NlmId: 9919269350606676
 JrId: 55123
 JournalTitle: Engineering science and technology
 MedAbbr: Eng Sci Technol
-ISSN (Print): 1308-2051
+ISSN (Print): 
 ISSN (Online): 2215-0986
 IsoAbbr: Eng Sci Technol
 NlmId: 9919269452706676
