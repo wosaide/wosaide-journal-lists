@@ -305206,3 +305206,11 @@ ISSN (Print): 1598-0316
 ISSN (Online): 2158-1606
 IsoAbbr: J Inf Disp
 NlmId: 9919282248406676
+--------------------------------------------------------
+JrId: 55282
+JournalTitle: ASIDE cardiovascular
+MedAbbr: ASIDE Cardiovasc
+ISSN (Print): 3069-9851
+ISSN (Online): 3069-9843
+IsoAbbr: ASIDE Cardiovasc
+NlmId: 9919282351206676
