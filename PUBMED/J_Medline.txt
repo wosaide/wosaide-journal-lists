@@ -304623,6 +304623,14 @@ ISSN (Online): 1659-2913
 IsoAbbr: Rev Costarric Psicol
 NlmId: 101686085
 --------------------------------------------------------
+JrId: 55188
+JournalTitle: ASA discoveries
+MedAbbr: ASA Discov
+ISSN (Print): 
+ISSN (Online): 3068-1618
+IsoAbbr: ASA Discov
+NlmId: 9919270151606676
+--------------------------------------------------------
 JrId: 55190
 JournalTitle: Artificial intelligence and imaging for diagnostic and treatment challenges in breast care : second Deep Breast Workshop, Deep-Breath 2025, held in conjunction with MICCAI 2025, Daejeon, South Korea, September 23, 2025, Proceedings. Dee...
 MedAbbr: Artif Intell Imaging Diagn Treat Chall Breast Care (2025)
@@ -305174,6 +305182,22 @@ ISSN (Print):
 ISSN (Online): 
 IsoAbbr: Austrian J Stat
 NlmId: 9919282136306676
+--------------------------------------------------------
+JrId: 55275
+JournalTitle: ... International Conference of the Ibero-American Society of Digital Graphics
+MedAbbr: Int Conf Ibero Am Soc Digit Graph
+ISSN (Print): 
+ISSN (Online): 3046-4250
+IsoAbbr: Int Conf Ibero Am Soc Digit Graph
+NlmId: 9919281944506676
+--------------------------------------------------------
+JrId: 55276
+JournalTitle: Proceedings of the International Conference on Computer-Aided Architectural Design Research in Asia
+MedAbbr: Proc Int Conf Comput Aided Archit Des Res Asia
+ISSN (Print): 2710-4257
+ISSN (Online): 2710-4265
+IsoAbbr: Proc Int Conf Comput Aided Archit Des Res Asia
+NlmId: 9919281944606676
 --------------------------------------------------------
 JrId: 55277
 JournalTitle: Nature progress. Oncology
